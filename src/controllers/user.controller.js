@@ -10,4 +10,4 @@ console.log("   Edad:", edad);
 console.log("   Es estudiante:", esEstudiante);
 
 //Aqui se encontraran las rutas para usuarios
-//cambio desde conflicto1
+//cambio desde conflicto1// Cambio desde conflicto
