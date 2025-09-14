@@ -1,6 +1,6 @@
 //Controlador de usuarios
 const nombre = "Ana García";
-let edad = 22;
+// desde main
 const esEstudiante = true;
 
 // Mostrar las variables en pantalla
@@ -11,3 +11,4 @@ console.log("   Es estudiante:", esEstudiante);
 
 //Aqui se encontraran las rutas para usuarios
 //cambio desde conflicto1// Cambio desde conflicto
+// Cambio desde conflicto
