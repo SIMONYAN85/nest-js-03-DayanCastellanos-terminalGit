@@ -1,5 +1,5 @@
 //Controlador de usuarios
-const nombre = "Ana García";
+const nombre = "Ana García (rama conflicto)";
 let edad = 22;
 const esEstudiante = true;
 
