@@ -1,5 +1,5 @@
 //Controlador de usuarios
-const nombre = "Ana García";
+const nombre = "Ana desde conflicto";
 // desde main
 const esEstudiante = true;
 
