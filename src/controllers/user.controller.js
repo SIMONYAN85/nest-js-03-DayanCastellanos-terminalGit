@@ -1,6 +1,6 @@
-//Controlador de usuarios
-const nombre = "Ana García (rama main)";
-let edad = 22;
+// Controlador de usuarios
+const nombre = "Ana García";
+console.log("Nombre:", nombre);
 const esEstudiante = true;
 
 // Mostrar las variables en pantalla
