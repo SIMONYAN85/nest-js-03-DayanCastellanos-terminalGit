@@ -1,5 +1,5 @@
 // Controlador de usuarios
-const nombre = "Ana García";
+const nombre = "Ana desde main";
 console.log("Nombre:", nombre);
 const esEstudiante = true;
 
