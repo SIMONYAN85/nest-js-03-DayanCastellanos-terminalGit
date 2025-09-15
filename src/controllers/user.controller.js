@@ -1,13 +1,15 @@
 // Controlador de usuarios
-const nombre = "Ana desde main";
-console.log("Nombre:", nombre);
+const nombre = "Ana García (versión combinada)";
+const edad = 25; // ejemplo
+const correo = "ana@gmail.com"; // ejemplo
 const esEstudiante = true;
 
 // Mostrar las variables en pantalla
-console.log("   Mis variables:");
-console.log("   Nombre:", nombre);
-console.log("   Edad:", edad);
-console.log("   Es estudiante:", esEstudiante);
+console.log("Mis variables:");
+console.log("Nombre:", nombre);
+console.log("Edad:", edad);
+console.log("Correo:", correo);
+console.log("Es estudiante:", esEstudiante);
 
-//Aqui se encontraran las rutas para usuarios
-//cambio desde conflicto1// Cambio desde conflicto
+// Aquí se encontrarán las rutas para usuarios
+// Cambio desde conflicto
